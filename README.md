@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi 👋 I'm G Subramanya Krishna.
 
-<!--
-**GSK2005/GSK2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & ML engineering student at BNMIT, Bengaluru (graduating 2027), looking for software engineering roles.
 
-Here are some ideas to get you started:
+- Python / Java, backend and APIs
+- Automation, OCR and data extraction tools, machine learning
+- Full-stack with the MERN stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech stack:
+
+Python · Java · SQL · FastAPI · Flask · React · Node.js · MongoDB · PostgreSQL · MySQL · AWS · Git · n8n
+
+📫 How to reach me:
+
+- LinkedIn: https://www.linkedin.com/in/g-subramanya-krishna-b85799380/
+- Email: gsubramanyakrishna@gmail.com
